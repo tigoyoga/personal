@@ -23,7 +23,7 @@ export function FadeIn({
     const ref = useRef(null);
     const isInView = useInView(ref, { once: true, amount });
 
-    const variants = {
+    const variants: Variants = {
         hidden: {
             opacity: 0,
             y: direction === "up" ? 40 : direction === "down" ? -40 : 0,
@@ -100,7 +100,7 @@ export function FadeInItem({
     children: React.ReactNode;
     className?: string;
 }) {
-    const variants = {
+    const variants: Variants = {
         hidden: { opacity: 0, y: 20, filter: "blur(4px)" },
         visible: {
             opacity: 1,
